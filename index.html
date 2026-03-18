@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 01</title>
+    <script>
+        //sintaxe de uma ação: fuction nomedaFunção
+        function mostrarMensagem(){
+            let nome = document.getElementById('txtNome').value;
+          alert('Oi ' + nome + ', tudo bem?')          
+
+        }
+        function teste(){
+
+        
+        }
+    </script>
+</head>
+<body>
+    <h1 style="text-align: center;">Adega Estevão</h1>
+    <!-- TAG H1 é um titulo maior-->
+    <h2>Apreciem com moderação</h2>
+    <!-- tiltulo médio-->
+    <h3>Te amo, Tial</h3>
+    <p>Rank de cervejas que gosto</p>
+    <a href="macaco.html" target="_blank">clique aqui</a>
+    <ul type="square">
+        <li>Antártica</li>
+        <li>Bhrama</li>
+        <li>Skol</li>
+    </ul>
+    <ol type="1">
+        <li>A</li>
+        <li>B</li>
+        <li>S</li>
+    </ol>
+    <br/>
+    <table border="3" width="80%">
+        <tr>
+            <td>1 Antártica</td>
+            <td>2 Bhrama</td>
+            <td>3 Heineken</td>
+        </tr>
+        <tr>
+            <td>4 Corona</td>
+            <td>5 Buduvieser</td>
+            <td>6 Skol</td>
+        </tr>
+        <tr>
+            <td>7 Crystal</td>
+            <td>8 Lokal</td>
+            <td>9 Bavaria</td>
+        </tr>
+    </table>
+
+    <br/>
+ 
+<input type="text" name="nome"
+id="txtNome"
+placeholder="Digite seu nome"/>
+
+<input type="button" value="Enviar"
+onclick="mostrarMensagem()"/>
+ </body>
+</html>
